@@ -1,0 +1,494 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Add-on Manager 1.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: zestcart-addon-manager\n"
+
+#. Plugin Name of the plugin
+#: zestcart-addon-manager.php
+msgid "ZestCart Add-on Manager"
+msgstr "ZestCart Add-on Manager"
+
+#. Plugin URI of the plugin
+#: zestcart-addon-manager.php
+msgid "https://zestcart.io"
+msgstr "https://zestcart.io"
+
+#. Description of the plugin
+#: zestcart-addon-manager.php
+#: src/manifest-strings.php:11
+msgid "Install and update ZestCart add-ons and themes from zestcart.io in one click, with your zestcart.io licence key. Every download's signature is checked first."
+msgstr "Instala y actualiza complementos y temas de ZestCart desde zestcart.io con un clic, con tu clave de licencia de zestcart.io. Primero se comprueba la firma de cada descarga."
+
+#. Author of the plugin
+#: zestcart-addon-manager.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#: src/manifest-strings.php:10
+msgid "Add-on Manager"
+msgstr "Gestor de complementos"
+
+#: src/Market.php:103
+msgid "Couldn’t reach zestcart.io. Check the site’s internet connection and try again."
+msgstr "No se pudo conectar con zestcart.io. Comprueba la conexión a internet del sitio e inténtalo de nuevo."
+
+#: src/Market.php:127
+msgid "The catalog isn’t available right now."
+msgstr "El catálogo no está disponible en este momento."
+
+#. translators: %s: version.
+#: src/Market.php:207
+#, php-format
+msgid "Needs PHP %s or newer."
+msgstr "Necesita PHP %s o posterior."
+
+#. translators: %s: version.
+#: src/Market.php:210
+#, php-format
+msgid "Needs WordPress %s or newer."
+msgstr "Necesita WordPress %s o posterior."
+
+#: src/Market.php:365
+msgid "A licence key looks like ZC-XXXX-XXXX-XXXX-XXXX. Find yours in your zestcart.io account, under Licences."
+msgstr "Una clave de licencia tiene este formato: ZC-XXXX-XXXX-XXXX-XXXX. Encuentra la tuya en tu cuenta de zestcart.io, en Licencias."
+
+#: src/Market.php:379
+msgid "zestcart.io didn’t accept this key."
+msgstr "zestcart.io no aceptó esta clave."
+
+#: src/Market.php:387
+msgid "The key couldn’t be saved."
+msgstr "No se pudo guardar la clave."
+
+#: src/Market.php:511
+msgid "That connection didn’t start on this site. Click Connect again."
+msgstr "Esa conexión no empezó en este sitio. Haz clic de nuevo en Conectar."
+
+#: src/Market.php:513
+msgid "The connection was cancelled."
+msgstr "Se canceló la conexión."
+
+#: src/Market.php:542
+msgid "zestcart.io didn’t confirm the connection. Click Connect again."
+msgstr "zestcart.io no confirmó la conexión. Haz clic de nuevo en Conectar."
+
+#: src/Market.php:564
+msgid "Connect your zestcart.io account first."
+msgstr "Conecta primero tu cuenta de zestcart.io."
+
+#: src/Market.php:579
+msgid "This site isn’t connected to your zestcart.io account any more. Connect it again."
+msgstr "Este sitio ya no está conectado a tu cuenta de zestcart.io. Vuelve a conectarlo."
+
+#: src/Market.php:582
+msgid "zestcart.io didn’t answer. Try again in a minute."
+msgstr "zestcart.io no respondió. Inténtalo de nuevo en un minuto."
+
+#. translators: %s: names of the licences.
+#: src/Market.php:622
+#, php-format
+msgid "Connected. Added your licences: %s."
+msgstr "Conectado. Licencias añadidas: %s."
+
+#: src/Market.php:623
+msgid "Connected. Your licences on this site are up to date."
+msgstr "Conectado. Tus licencias en este sitio están al día."
+
+#. translators: %s: names of the licences.
+#: src/Market.php:626
+#, php-format
+msgid "Already used on all their sites: %s. Free a site in your zestcart.io account, then click Check for new."
+msgstr "Ya en uso en todos sus sitios: %s. Libera un sitio en tu cuenta de zestcart.io y haz clic en Buscar novedades."
+
+#: src/Market.php:683
+msgid "Your licences don’t include this one. Buy it on zestcart.io, or upgrade to Pro, then click Check for new."
+msgstr "Tus licencias no incluyen este. Cómpralo en zestcart.io o pásate a Pro y haz clic en Buscar novedades."
+
+#: src/Market.php:688
+msgid "Add-ons and themes install with a zestcart.io licence key. A free account gives you one: connect your account or add the key at the top of this screen."
+msgstr "Los complementos y temas se instalan con una clave de licencia de zestcart.io. Una cuenta gratuita te da una: conecta tu cuenta o añade la clave arriba en esta pantalla."
+
+#: src/Market.php:689
+msgid "Paid plugins and themes need a zestcart.io licence. Connect your account or add your key at the top of this screen."
+msgstr "Los plugins y temas de pago necesitan una licencia de zestcart.io. Conecta tu cuenta o añade tu clave arriba en esta pantalla."
+
+#: src/Market.php:706
+msgid "zestcart.io refused the download."
+msgstr "zestcart.io rechazó la descarga."
+
+#: src/Market.php:730
+msgid "The catalog entry for this package is incomplete."
+msgstr "La entrada del catálogo para este paquete está incompleta."
+
+#. translators: %s: error.
+#: src/Market.php:738
+#, php-format
+msgid "The download failed: %s"
+msgstr "La descarga falló: %s"
+
+#: src/Market.php:762
+msgid "The download is incomplete or changed. Nothing was installed."
+msgstr "La descarga está incompleta o modificada. No se ha instalado nada."
+
+#: src/Market.php:765
+msgid "The download doesn’t match the catalog. Nothing was installed."
+msgstr "La descarga no coincide con el catálogo. No se ha instalado nada."
+
+#: src/Market.php:771
+msgid "This package isn’t signed by zestcart.io. Nothing was installed."
+msgstr "Este paquete no está firmado por zestcart.io. No se ha instalado nada."
+
+#: src/Market.php:787
+msgid "This site doesn’t allow installing plugins or themes (DISALLOW_FILE_MODS)."
+msgstr "Este sitio no permite instalar plugins ni temas (DISALLOW_FILE_MODS)."
+
+#: src/Market.php:791
+msgid "That plugin or theme isn’t in the catalog."
+msgstr "Ese plugin o tema no está en el catálogo."
+
+#: src/Market.php:809
+msgid "WordPress couldn’t install it (is it already installed?)."
+msgstr "WordPress no pudo instalarlo (¿ya está instalado?)."
+
+#: src/Market.php:826
+#: src/Market.php:833
+msgid "Install it first."
+msgstr "Instálalo primero."
+
+#: src/Market.php:848
+#: src/Market.php:877
+msgid "It isn’t installed."
+msgstr "No está instalado."
+
+#: src/Market.php:862
+msgid "This site doesn’t allow removing plugins or themes."
+msgstr "Este sitio no permite eliminar plugins ni temas."
+
+#: src/Market.php:870
+msgid "Switch to another theme before removing this one."
+msgstr "Cambia a otro tema antes de eliminar este."
+
+#: src/Market.php:880
+msgid "Deactivate it before removing it."
+msgstr "Desactívalo antes de eliminarlo."
+
+#: src/Market.php:970
+msgid "That plugin or theme isn’t in the catalog any more."
+msgstr "Ese plugin o tema ya no está en el catálogo."
+
+#: src/Rest.php:83
+msgid "That key isn’t on this site."
+msgstr "Esa clave no está en este sitio."
+
+#: src/Rest.php:182
+msgid "Your account can’t do that."
+msgstr "Tu cuenta no puede hacer eso."
+
+#. translators: %s: date.
+#: admin/screen.js:48
+#, js-format
+msgid "renews or ends %s"
+msgstr "se renueva o termina el %s"
+
+#. translators: 1: sites in use, 2: sites allowed.
+#: admin/screen.js:58
+#, js-format
+msgid "%1$s of %2$s site"
+msgid_plural "%1$s of %2$s sites"
+msgstr[0] "%1$s de %2$s sitio"
+msgstr[1] "%1$s de %2$s sitios"
+
+#: admin/screen.js:67
+msgid "Unlimited sites"
+msgstr "Sitios ilimitados"
+
+#: admin/screen.js:108
+msgid "Disconnected. Your keys stay on this site."
+msgstr "Desconectado. Tus claves siguen en este sitio."
+
+#: admin/screen.js:127
+msgid "Licence added to this site"
+msgstr "Licencia añadida a este sitio"
+
+#: admin/screen.js:142
+msgid "Remove this licence from this site? What it installed keeps working, but won’t update until you add a licence for it again."
+msgstr "¿Quitar esta licencia de este sitio? Lo que instaló sigue funcionando, pero no se actualizará hasta que vuelvas a añadir una licencia."
+
+#: admin/screen.js:157
+msgid "Licence removed from this site"
+msgstr "Licencia quitada de este sitio"
+
+#: admin/screen.js:181
+msgid "Licence key"
+msgstr "Clave de licencia"
+
+#: admin/screen.js:182
+msgid "ZC-XXXX-XXXX-XXXX-XXXX"
+msgstr "ZC-XXXX-XXXX-XXXX-XXXX"
+
+#: admin/screen.js:198
+msgid "Add key"
+msgstr "Añadir clave"
+
+#: admin/screen.js:204
+msgid "Licences"
+msgstr "Licencias"
+
+#. translators: %s: email address.
+#: admin/screen.js:207
+#, js-format
+msgid "Connected to %s on zestcart.io. Keys you buy there are added here."
+msgstr "Conectado a %s en zestcart.io. Las claves que compres allí se añaden aquí."
+
+#: admin/screen.js:213
+msgid "Connect your zestcart.io account and your keys are added for you, one for each add-on you bought, or Pro for everything. Or paste a key."
+msgstr "Conecta tu cuenta de zestcart.io y tus claves se añaden solas: una por cada complemento que compraste, o Pro para todo. O pega una clave."
+
+#: admin/screen.js:222
+msgid "Your zestcart.io account"
+msgstr "Tu cuenta de zestcart.io"
+
+#: admin/screen.js:235
+msgid "Find new keys"
+msgstr "Buscar claves nuevas"
+
+#: admin/screen.js:245
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: admin/screen.js:256
+msgid "Connect your account"
+msgstr "Conectar tu cuenta"
+
+#: admin/screen.js:277
+msgid "Licence"
+msgstr "Licencia"
+
+#: admin/screen.js:284
+#: admin/screen.js:410
+msgid "Active"
+msgstr "Activa"
+
+#: admin/screen.js:285
+msgid "Not active"
+msgstr "Inactiva"
+
+#: admin/screen.js:303
+msgid "Remove from this site"
+msgstr "Quitar de este sitio"
+
+#: admin/screen.js:317
+msgid "Add a key"
+msgstr "Añadir una clave"
+
+#: admin/screen.js:374
+msgid "Not in your licences"
+msgstr "No incluido en tus licencias"
+
+#: admin/screen.js:375
+msgid "Needs a licence"
+msgstr "Necesita licencia"
+
+#: admin/screen.js:379
+msgid "Install"
+msgstr "Instalar"
+
+#. translators: %s: item.version
+#: admin/screen.js:386
+#, js-format
+msgid "Update to %s"
+msgstr "Actualizar a %s"
+
+#: admin/screen.js:398
+msgid "Use this theme"
+msgstr "Usar este tema"
+
+#: admin/screen.js:399
+msgid "Activate"
+msgstr "Activar"
+
+#: admin/screen.js:409
+msgid "Current theme"
+msgstr "Tema actual"
+
+#. translators: %s: item.name
+#: admin/screen.js:427
+#, js-format
+msgid "About %s"
+msgstr "Acerca de %s"
+
+#: admin/screen.js:471
+#: admin/screen.js:945
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/screen.js:472
+#: admin/screen.js:946
+msgid "Free"
+msgstr "Gratis"
+
+#. translators: %s: item.installed
+#: admin/screen.js:491
+#, js-format
+msgid "Installed %s"
+msgstr "Instalado %s"
+
+#. translators: %s: item.version
+#: admin/screen.js:498
+#, js-format
+msgid "Version %s"
+msgstr "Versión %s"
+
+#: admin/screen.js:517
+msgid "Deactivate"
+msgstr "Desactivar"
+
+#: admin/screen.js:524
+msgid "Remove"
+msgstr "Quitar"
+
+#: admin/screen.js:564
+msgid "Catalog updated"
+msgstr "Catálogo actualizado"
+
+#: admin/screen.js:568
+msgid "Couldn’t reach zestcart.io"
+msgstr "No se pudo conectar con zestcart.io"
+
+#: admin/screen.js:581
+msgid "Installing"
+msgstr "Instalando"
+
+#: admin/screen.js:582
+msgid "Updating"
+msgstr "Actualizando"
+
+#: admin/screen.js:585
+msgid "Switching theme"
+msgstr "Cambiando de tema"
+
+#: admin/screen.js:586
+msgid "Activating"
+msgstr "Activando"
+
+#: admin/screen.js:587
+msgid "Deactivating"
+msgstr "Desactivando"
+
+#: admin/screen.js:588
+msgid "Removing"
+msgstr "Eliminando"
+
+#. translators: %s: item.name
+#: admin/screen.js:595
+#, js-format
+msgid "Remove %s from this site? Its settings stay in the database."
+msgstr "¿Quitar %s de este sitio? Sus ajustes se quedan en la base de datos."
+
+#. translators: %s: item.name
+#: admin/screen.js:611
+#, js-format
+msgid "Switch your store to %s? Shoppers see the new look straight away."
+msgstr "¿Cambiar tu tienda a %s? Los compradores verán el nuevo aspecto al instante."
+
+#: admin/screen.js:639
+msgid "now your theme"
+msgstr "ahora es tu tema"
+
+#: admin/screen.js:689
+msgid "Themes"
+msgstr "Temas"
+
+#: admin/screen.js:690
+msgid "Plugins"
+msgstr "Plugins"
+
+#: admin/screen.js:693
+msgid "Store designs made for ZestCart, by category. Install them with your zestcart.io licence key: free ones with a free account’s key, Pro ones with Pro."
+msgstr "Diseños de tienda hechos para ZestCart, por categoría. Instálalos con tu clave de licencia de zestcart.io: los gratuitos con la clave de una cuenta gratuita, los Pro con Pro."
+
+#: admin/screen.js:697
+msgid "Add-ons we make for ZestCart: more features without changing your store’s core. Install them with your zestcart.io licence key: free ones with a free account’s key, Pro ones with Pro."
+msgstr "Complementos que creamos para ZestCart: más funciones sin tocar el núcleo de tu tienda. Instálalos con tu clave de licencia de zestcart.io: los gratuitos con la clave de una cuenta gratuita, los Pro con Pro."
+
+#: admin/screen.js:708
+msgid "Check for new"
+msgstr "Buscar novedades"
+
+#: admin/screen.js:722
+msgid "The catalog isn’t available"
+msgstr "El catálogo no está disponible"
+
+#: admin/screen.js:772
+msgid "This site doesn’t allow installing or removing plugins and themes (DISALLOW_FILE_MODS), so you can browse only."
+msgstr "Este sitio no permite instalar ni eliminar plugins y temas (DISALLOW_FILE_MODS), así que solo puedes explorar."
+
+#: admin/screen.js:783
+msgid "Category"
+msgstr "Categoría"
+
+#: admin/screen.js:789
+msgid "All"
+msgstr "Todos"
+
+#. translators: %s: number of updates.
+#: admin/screen.js:809
+#, js-format
+msgid "Installed (%s update)"
+msgid_plural "Installed (%s updates)"
+msgstr[0] "Instalados (%s actualización)"
+msgstr[1] "Instalados (%s actualizaciones)"
+
+#: admin/screen.js:817
+msgid "Installed"
+msgstr "Instalados"
+
+#: admin/screen.js:825
+#: admin/screen.js:829
+msgid "Search"
+msgstr "Buscar"
+
+#: admin/screen.js:852
+msgid "Nothing matches"
+msgstr "No hay coincidencias"
+
+#: admin/screen.js:856
+msgid "Nothing here yet"
+msgstr "Aún no hay nada aquí"
+
+#: admin/screen.js:862
+msgid "Try another category or search."
+msgstr "Prueba otra categoría o búsqueda."
+
+#: admin/screen.js:866
+msgid "New plugins and themes appear here as we publish them."
+msgstr "Los nuevos plugins y temas aparecerán aquí cuando los publiquemos."
+
+#: admin/screen.js:899
+msgid "Need something made for your store?"
+msgstr "¿Necesitas algo a medida para tu tienda?"
+
+#: admin/screen.js:911
+msgid "Hire us"
+msgstr "Contrátanos"
+
+#. translators: 1: Free or Pro, 2: version number, 3: date.
+#: admin/screen.js:940
+#, js-format
+msgid "%1$s · Version %2$s · Updated %3$s"
+msgstr "%1$s · Versión %2$s · Actualizado el %3$s"
+
+#. translators: %s: open.requires.zestcart
+#: admin/screen.js:952
+#, js-format
+msgid " · Needs ZestCart %s+"
+msgstr " · Necesita ZestCart %s+"
+
+#: admin/screen.js:1000
+msgid "What’s new"
+msgstr "Novedades"

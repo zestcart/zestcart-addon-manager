@@ -1,0 +1,120 @@
+/* ZestCart → Plugins / Themes */
+.zc-market-licence {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+.zc-market-licence .zc-field {
+	flex: 1 1 260px;
+	margin: 0;
+}
+
+.zc-market-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: 16px;
+}
+
+.zc-market-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	border: 1px solid var(--zc-border);
+	border-radius: var(--zc-radius-lg);
+	background: var(--zc-surface);
+}
+
+.zc-market-card__media {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 96px;
+	padding: 0;
+	border: 0;
+	border-bottom: 1px solid var(--zc-border);
+	background: var(--zc-surface-sunken);
+	color: var(--zc-text-subtle);
+	cursor: pointer;
+}
+
+.zc-market-card.is-theme .zc-market-card__media {
+	height: auto;
+	aspect-ratio: 4 / 3;
+}
+
+.zc-market-card__media img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.zc-market-card:not(.is-theme) .zc-market-card__media img {
+	width: 56px;
+	height: 56px;
+	border-radius: var(--zc-radius);
+	object-fit: contain;
+}
+
+.zc-market-card__body {
+	flex: 1;
+	padding: 14px 16px 8px;
+}
+
+.zc-market-card__title {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.zc-market-card__summary {
+	margin: 6px 0;
+	color: var(--zc-text-muted);
+	font-size: var(--zc-text-sm);
+	line-height: 1.45;
+}
+
+.zc-market-card__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	padding: 10px 16px 14px;
+}
+
+.zc-market-shots {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 8px;
+}
+
+.zc-market-shots img {
+	width: 100%;
+	border: 1px solid var(--zc-border);
+	border-radius: var(--zc-radius);
+}
+
+.zc-market-hire {
+	text-align: center;
+}
+
+.zc-market-card__name {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--zc-text);
+	font: inherit;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+}
+
+.zc-market-card__name:hover {
+	text-decoration: underline;
+}
+.zc-market-keys{list-style:none;margin:0 0 12px;padding:0}
+.zc-market-keys li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--zc-border,#e5e2dc)}
+.zc-market-keys li:first-child{border-top:0;padding-top:0}
+.zc-market-keys code{font-size:12px}
